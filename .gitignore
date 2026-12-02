@@ -34,3 +34,4 @@ build/
 
 .terraform/
 
+k8s/mysql-secret.yaml
